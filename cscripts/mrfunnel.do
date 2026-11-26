@@ -2,6 +2,7 @@
 * 29aug2017
 
 cscript mrfunnel adofiles mrfunnel
+set varabbrev off
 
 about
 

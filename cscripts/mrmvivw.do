@@ -2,6 +2,7 @@
 * 22jun2020
 
 cscript mrmvivw adofiles mrmvivw mvivw mvmr
+set varabbrev off
 
 about
 

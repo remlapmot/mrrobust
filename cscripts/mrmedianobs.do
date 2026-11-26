@@ -2,6 +2,7 @@
 * 4jun2016
 
 cscript mrmedianobs adofiles mrmedianobs mrmedianobs_work
+set varabbrev off
 
 about
 

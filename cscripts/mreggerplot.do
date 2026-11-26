@@ -2,6 +2,7 @@
 * 6jun2016
 
 cscript mreggerplot adofiles mreggerplot mregger
+set varabbrev off
 
 about
 

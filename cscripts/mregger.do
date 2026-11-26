@@ -2,6 +2,7 @@
 * 04jun2016
 
 cscript mregger adofiles mregger
+set varabbrev off
 
 about
 

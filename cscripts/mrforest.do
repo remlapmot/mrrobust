@@ -2,6 +2,7 @@
 * 16jun2017
 
 cscript mrforest adofiles mrforest
+set varabbrev off
 
 about
 

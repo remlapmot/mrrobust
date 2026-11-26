@@ -2,6 +2,7 @@
 * 2020-07-31
 
 cscript mrleaveoneout adofiles mrleaveoneout
+set varabbrev off
 
 about
 

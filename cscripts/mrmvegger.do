@@ -2,6 +2,7 @@
 * 22un2020
 
 cscript mrmvegger adofiles mrmvegger
+set varabbrev off
 
 about
 

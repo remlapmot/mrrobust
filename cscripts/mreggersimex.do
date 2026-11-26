@@ -2,6 +2,7 @@
 * 23jul2017
 
 cscript mreggersimex adofiles mreggersimex mreggersimexonce
+set varabbrev off
 
 about
 

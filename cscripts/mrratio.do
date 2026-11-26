@@ -2,6 +2,7 @@
 * 6jun2017
 
 cscript mrratio adofiles mrratio
+set varabbrev off
 
 about
 

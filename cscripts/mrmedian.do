@@ -2,6 +2,7 @@
 * 3jun2016
 
 cscript mrmedian adofiles mrmedian
+set varabbrev off
 
 about
 

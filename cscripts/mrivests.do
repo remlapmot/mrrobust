@@ -2,6 +2,7 @@
 * 10jun2017
 
 cscript mrivests adofiles mrivests
+set varabbrev off
 
 about
 

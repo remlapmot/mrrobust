@@ -2,6 +2,7 @@
 * 2aug2017
 
 cscript mrmodalplot adofiles mrmodalplot
+set varabbrev off
 
 about
 

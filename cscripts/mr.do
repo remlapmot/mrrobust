@@ -19,6 +19,7 @@ mrmedianobs_work ///
 mrmodal ///
 mrmodalplot ///
 mrratio
+set varabbrev off
 
 about
 

@@ -2,6 +2,7 @@
 * 2jun2017
 
 cscript mrmodal adofiles mrmodal
+set varabbrev off
 
 about
 
