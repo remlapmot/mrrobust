@@ -2,7 +2,7 @@
       name:  mrfunnel
        log:  /Users/eptmp/Documents/GitHub/mrrobust/cscripts/mrfunnel.log
   log type:  text
- opened on:   9 Jul 2026, 11:05:44
+ opened on:  26 Nov 2026, 09:54:43
 
 . * mrfunnel testcode
 . * 29aug2017
@@ -14,11 +14,13 @@
 /Users/eptmp/Documents/GitHub/mrrobust/mrfunnel.ado
 *! 0.1.0 Tom Palmer 29aug2017
 
+. set varabbrev off
+
 . 
 . about
 
 StataNow/MP 19.5 for Unix (Apple Silicon)
-Revision 03 Jun 2026
+Revision 04 Nov 2026
 Copyright 1985-2025 StataCorp LLC
 
 Total usable memory: 18.00 GB
@@ -113,5 +115,5 @@ end of do-file
       name:  mrfunnel
        log:  /Users/eptmp/Documents/GitHub/mrrobust/cscripts/mrfunnel.log
   log type:  text
- closed on:   9 Jul 2026, 11:05:51
+ closed on:  26 Nov 2026, 09:54:50
 -------------------------------------------------------------------------------

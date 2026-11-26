@@ -2,7 +2,7 @@
       name:  mrforest
        log:  /Users/eptmp/Documents/GitHub/mrrobust/cscripts/mrforest.log
   log type:  text
- opened on:   9 Jul 2026, 11:05:27
+ opened on:  26 Nov 2026, 09:54:30
 
 . * mrforest cscript
 . * 16jun2017
@@ -14,11 +14,13 @@
 /Users/eptmp/Documents/GitHub/mrrobust/mrforest.ado
 *! version 0.1.0 Tom Palmer 15jun2017
 
+. set varabbrev off
+
 . 
 . about
 
 StataNow/MP 19.5 for Unix (Apple Silicon)
-Revision 03 Jun 2026
+Revision 04 Nov 2026
 Copyright 1985-2025 StataCorp LLC
 
 Total usable memory: 18.00 GB
@@ -174,5 +176,5 @@ end of do-file
       name:  mrforest
        log:  /Users/eptmp/Documents/GitHub/mrrobust/cscripts/mrforest.log
   log type:  text
- closed on:   9 Jul 2026, 11:05:44
+ closed on:  26 Nov 2026, 09:54:43
 -------------------------------------------------------------------------------

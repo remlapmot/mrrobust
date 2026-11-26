@@ -2,7 +2,7 @@
       name:  mrmedianobs
        log:  /Users/eptmp/Documents/GitHub/mrrobust/cscripts/mrmedianobs.log
   log type:  text
- opened on:   9 Jul 2026, 11:05:52
+ opened on:  26 Nov 2026, 09:54:51
 
 . * mrmedianobs cscript
 . * 4jun2016
@@ -18,11 +18,13 @@
 /Users/eptmp/Documents/GitHub/mrrobust/mrmedianobs_work.ado
 *! version 0.1.0 04jun2016 Tom Palmer
 
+. set varabbrev off
+
 . 
 . about
 
 StataNow/MP 19.5 for Unix (Apple Silicon)
-Revision 03 Jun 2026
+Revision 04 Nov 2026
 Copyright 1985-2025 StataCorp LLC
 
 Total usable memory: 18.00 GB
@@ -369,5 +371,5 @@ end of do-file
       name:  mrmedianobs
        log:  /Users/eptmp/Documents/GitHub/mrrobust/cscripts/mrmedianobs.log
   log type:  text
- closed on:   9 Jul 2026, 11:06:01
+ closed on:  26 Nov 2026, 09:54:59
 -------------------------------------------------------------------------------

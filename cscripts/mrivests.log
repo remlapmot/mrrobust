@@ -2,7 +2,7 @@
       name:  mrivests
        log:  /Users/eptmp/Documents/GitHub/mrrobust/cscripts/mrivests.log
   log type:  text
- opened on:   9 Jul 2026, 11:05:51
+ opened on:  26 Nov 2026, 09:54:50
 
 . * mrivests testcode
 . * 10jun2017
@@ -14,11 +14,13 @@
 /Users/eptmp/Documents/GitHub/mrrobust/mrivests.ado
 *! 0.1.0 Tom Palmer 10jun2017
 
+. set varabbrev off
+
 . 
 . about
 
 StataNow/MP 19.5 for Unix (Apple Silicon)
-Revision 03 Jun 2026
+Revision 04 Nov 2026
 Copyright 1985-2025 StataCorp LLC
 
 Total usable memory: 18.00 GB
@@ -241,5 +243,5 @@ end of do-file
       name:  mrivests
        log:  /Users/eptmp/Documents/GitHub/mrrobust/cscripts/mrivests.log
   log type:  text
- closed on:   9 Jul 2026, 11:05:51
+ closed on:  26 Nov 2026, 09:54:50
 -------------------------------------------------------------------------------

@@ -2,7 +2,7 @@
       name:  mrmvegger
        log:  /Users/eptmp/Documents/GitHub/mrrobust/cscripts/mrmvegger.log
   log type:  text
- opened on:   9 Jul 2026, 11:06:36
+ opened on:  26 Nov 2026, 09:55:28
 
 . * mrmvegger cscript
 . * 22un2020
@@ -14,11 +14,13 @@
 /Users/eptmp/Documents/GitHub/mrrobust/mrmvegger.ado
 *! version 0.1.0 23jun2020 Tom Palmer
 
+. set varabbrev off
+
 . 
 . about
 
 StataNow/MP 19.5 for Unix (Apple Silicon)
-Revision 03 Jun 2026
+Revision 04 Nov 2026
 Copyright 1985-2025 StataCorp LLC
 
 Total usable memory: 18.00 GB
@@ -812,5 +814,5 @@ end of do-file
       name:  mrmvegger
        log:  /Users/eptmp/Documents/GitHub/mrrobust/cscripts/mrmvegger.log
   log type:  text
- closed on:   9 Jul 2026, 11:06:39
+ closed on:  26 Nov 2026, 09:55:29
 -------------------------------------------------------------------------------
